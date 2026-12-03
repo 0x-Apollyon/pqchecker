@@ -60,24 +60,36 @@ View help
 ```
 python3 pqchecker.py -h
 ```
+
+<img width="1492" height="917" alt="image" src="https://github.com/user-attachments/assets/1f6b63ef-6834-4e76-a76c-3610cff4a8a2" />
+
  
 Default usage
  
 ```
 python3 pqchecker.py cloudflare.com
 ```
+
+<img width="1005" height="202" alt="image" src="https://github.com/user-attachments/assets/2ee9b3e5-7f6b-4f8f-b5be-4f2bb8fa18a2" />
+
  
 Multiple targets and custom ports
  
 ```
 python3 pqchecker.py cloudflare.com google.com example.com:8443
 ```
+
+<img width="1402" height="512" alt="image" src="https://github.com/user-attachments/assets/28db0fdf-448e-48b3-b3bc-4751db3c51d5" />
+
  
 Full PQ group matrix
  
 ```
 python3 pqchecker.py -e cloudflare.com
 ```
+
+<img width="1037" height="382" alt="image" src="https://github.com/user-attachments/assets/13e84859-f3ff-40e4-a0c7-e6abf3e85d65" />
+
  
 Scan a list of hosts from a file
  
