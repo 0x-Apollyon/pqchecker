@@ -11,7 +11,7 @@
                      ░                       ░                                           
 ```
 
-# er: Check if a website uses Post-Quantum Encryption
+# PQChecker: Check if a website uses Post-Quantum Encryption
 
 Recently there has been lot of FUD on Xitter about AI labs cracking RSA/ECC. While I personally believe its cap, Im just a nobody on the interwebs and you shouldnt take my word for it. Even if you believe its true, freaking out doesnt help anyone. As a sysadmin, your servers wont magically start using PQC if the only thing you do is panic on social media. <br>
 
